@@ -17,7 +17,7 @@ Show these steps on screen (a screen recording, or a few clear screenshots):
    ```
 3. Run it on a real log and generate a rule:
    ```
-   python logtriage.py --input ssh_auth_log.txt --output results.csv --rule sigma --rule-out rule.txt
+   python logtriage.py --input apache_access_log.txt --output results.csv --rule sigma --rule-out rule.txt
    ```
 4. Open `results.csv` and `rule.txt` to show the output.
 5. Run the tests to show they pass:
@@ -32,18 +32,16 @@ Show these steps on screen (a screen recording, or a few clear screenshots):
 ## Example run
 
 ```
-$ python logtriage.py --input ssh_auth_log.txt --rule sigma --rule-out rule.txt
-Connected. Model: Qwen/Qwen2.5-Coder-7B-Instruct
-Assessing 200 entries from ssh_auth_log.txt ...
-  BENIGN     121
-  SUSPICIOUS  58
-  MALICIOUS   21
-Wrote triage_results.csv
+$ python logtriage.py --input apache_access_log.txt --output results.csv --json results.json --rule sigma --rule-out rule.txt
+Connected. Model: qwen3.5-122b-a10b
+Assessing 200 entries from apache_access_log.txt ...
+  BENIGN     140
+  MALICIOUS  32
+  SUSPICIOUS 28
+Wrote results.csv
+Wrote results.json
 Wrote rule.txt
 ```
-
-Put your recording link (or screenshots) here, plus one or two sentences about
-what the tool does and what you would improve next.
 
 **Demo video:** https://utsacloud-my.sharepoint.com/:v:/g/personal/aidan_delatorre_my_utsa_edu/IQA5IjbF02SPRqsKOxEUL0lSATM9Uylu6RWZfNwBhNcHP00?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=0zlCD4
 
