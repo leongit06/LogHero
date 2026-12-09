@@ -44,3 +44,7 @@ Wrote rule.txt
 
 Put your recording link (or screenshots) here, plus one or two sentences about
 what the tool does and what you would improve next.
+
+**Demo video:** https://utsacloud-my.sharepoint.com/:v:/g/personal/aidan_delatorre_my_utsa_edu/IQA5IjbF02SPRqsKOxEUL0lSATM9Uylu6RWZfNwBhNcHP00?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=0zlCD4
+
+LogHero reads a security log file, uses a Qwen model to label each entry BENIGN, SUSPICIOUS or MALICIOUS with a severity and reason, and can generate a Sigma detection rule from what it finds. Next, I would add a `--severity-min` filter and test the generated rule against a real SigmaHQ rule.
